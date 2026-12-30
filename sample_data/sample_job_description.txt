@@ -1,0 +1,3 @@
+We are looking for a backend developer skilled in Python, Django, REST APIs, PostgreSQL, and Docker
+with strong communication skills. The candidate will design and build scalable services, write clean
+and tested code, and work closely with the frontend team. Experience with Git and cloud deployment is a plus.

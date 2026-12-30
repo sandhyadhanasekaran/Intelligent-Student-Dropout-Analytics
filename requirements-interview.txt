@@ -1,0 +1,7 @@
+# OPTIONAL extras for the Interview Intelligence tab (the dropout system works without these).
+# Install with:  pip install -r requirements-interview.txt
+faster-whisper>=1.0.3      # speech-to-text (downloads a ~150 MB model on first use; needs internet once)
+vaderSentiment>=3.3.2      # sentiment of the answers
+fpdf2>=2.7.9               # PDF report
+opencv-python-headless>=4.10.0   # face detection for video
+imageio-ffmpeg>=0.5.1      # bundled ffmpeg: reads mp3/m4a/mp4/mov/webm, so no separate ffmpeg install is needed

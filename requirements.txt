@@ -1,0 +1,11 @@
+streamlit>=1.30.0
+pandas>=1.5.0
+numpy>=1.23.0
+scikit-learn>=1.4.0      # 1.4+ lets Random Forest / Decision Tree use monotonic constraints
+scipy>=1.9.0             # used for the density plots
+matplotlib>=3.6.0
+seaborn>=0.12.0
+requests>=2.28.0         # Claude API calls (AI advisor)
+statsmodels>=0.14.0      # ARIMA forecasting (falls back to a linear trend if missing)
+shap>=0.44.0             # exact SHAP values (falls back to occlusion-based explanations if missing)
+xgboost>=1.7.0           # optional
