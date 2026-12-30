@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎓 Intelligent Silent Student Dropout Analytics System (v2)
 
 Detects students who are *silently* disengaging, explains **why**, forecasts where their risk is heading,
@@ -139,3 +140,7 @@ test_core.py  requirements.txt  requirements-interview.txt
 sample_data/ (raw_*.csv, clean_*.csv, cleaning_report.md, DATA_DICTIONARY.md, demo_*.csv, sample_job_description.txt)   modules/ (interview pipeline)
 data/ (interventions.db is created here)   reports/
 ```
+=======
+# Intelligent-Student-Dropout-Analytics
+AI-Based Student Dropout Prediction and Early Warning System
+>>>>>>> c2a37133a72e6b3ef4ee727b1501fdcc6768f0c2
