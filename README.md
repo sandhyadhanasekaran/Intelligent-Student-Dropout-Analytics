@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
 # 🎓 Intelligent Silent Student Dropout Analytics System (v2)
 
 Detects students who are *silently* disengaging, explains **why**, forecasts where their risk is heading,
